@@ -132,36 +132,3 @@
 한 장면을 반복한 단독 시험으로 모델별 처리 프레임이 달랐습니다. 첫 경고 시점은 영상 내 사건의 시각이며, 실제 시스템 지연시간이나 검출 정확도를 나타내지 않습니다. 최종 통합 시연에는 YOLOv8s를 사용했습니다.
 
 </details>
-
-<details>
-<summary><strong>V-TRAX Vision-AI-SoC</strong> — Zynq-7000 기반 FPGA 영상 처리 시스템</summary>
-
-- Zynq-7000 및 Zybo Z7-20 기반 시스템 구성
-- AXI4-Lite 인터페이스를 활용한 하드웨어 모듈 제어
-- INT8 연산을 위한 4×4 Systolic Array 구현
-- 카메라 입력 기반 영상 데이터 처리 구조 구성
-- FPGA와 소프트웨어 간 데이터 연동 및 동작 검증
-
-</details>
-
-<details>
-<summary><strong>Smart Streetlight System</strong> — 센서 및 AI 기반 보행자 사고 예방 시스템</summary>
-
-- Arduino 및 PIR 센서를 활용한 보행자 감지 기능 구현
-- AI 비전 센서를 활용한 객체 인식 기능 구성
-- Android 애플리케이션 및 UDP 통신 연동
-- 백그라운드 서비스와 사용자 알림 기능 구현
-- 센서 민감도 및 주변 환경에 따른 오작동 테스트
-
-</details>
-
-<details>
-<summary><strong>AI-based Object Detection Service</strong> — YOLO 기반 객체 탐지 서비스</summary>
-
-- Python 및 YOLO 기반 객체 탐지 모델 활용
-- Django 기반 백엔드 API 개발
-- AWS 환경을 활용한 서비스 구성
-- AI 모델과 웹 서비스 간 데이터 연동
-- 팀 프로젝트에서 백엔드 개발 및 협업 경험
-
-</details>
